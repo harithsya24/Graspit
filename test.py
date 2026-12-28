@@ -7,7 +7,7 @@ load_dotenv()
 
 # ✅ Check key
 api_key = os.getenv("OPENROUTER_API_KEY")
-print("Using key:", api_key[:10] + "..." if api_key else "Key not loaded")
+print("Key loaded" if api_key else "Key not loaded")
 
 # ✅ Define headers and payload
 headers = {

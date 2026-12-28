@@ -187,7 +187,6 @@ Visual: ..."""
         
         try:
             print("🧠 Generating script with AI...")
-            print(f"🔑 Using API key: {self.config.OPENROUTER_API_KEY[:20]}...")
             response = requests.post(
                 self.config.OPENROUTER_URL, 
                 json=payload, 
